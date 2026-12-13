@@ -10,7 +10,7 @@
 
 ## 1. Resumen Ejecutivo
 
-El servidor `admsrv01` (`192.168.72.164`), que alojaba una instancia de **WordPress 6.9.x** sobre Apache2 y MySQL, fue comprometido desde la dirección IP atacante `192.168.72.131`.
+El servidor `admsrv01`  (`192.168.72.164`), que alojaba una instancia de **WordPress 6.9.x** sobre Apache2 y MySQL, fue comprometido desde la dirección IP atacante `192.168.72.131`.
 
 Tras una fase de reconocimiento automatizado con **WPScan v3.8.28**, el atacante explotó mediante la herramienta `wp2shell` una cadena de ejecución remota de código sin autenticación en WordPress Core (**CVE-2026-60137** + **CVE-2026-63030**), creando cuentas de administrador temporales (`wp2_*`) e instalando plugins maliciosos con *web shells* en PHP. Posteriormente, aprovechó la reutilización de contraseñas entre el panel de WordPress y el sistema operativo para autenticarse vía **SSH como `root`**, estableció persistencia mediante clave pública en `/root/.ssh/authorized_keys`, volcó todas las bases de datos MySQL en `/root/config.sql` y exfiltró el respaldo vía **SFTP**.
 
@@ -19,6 +19,7 @@ Tras una fase de reconocimiento automatizado con **WPScan v3.8.28**, el atacante
 ## 2. Verificación de Resolución
 
 ![Verificación ShellForSell HTB](./verificacion.png)
+
 
 ---
 
