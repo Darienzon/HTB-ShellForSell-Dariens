@@ -18,7 +18,7 @@ Tras una fase de reconocimiento automatizado con **WPScan v3.8.28**, el atacante
 
 ## 2. Verificación de Resolución
 
-![Verificación ShellForSell HTB](./verificacion.png)
+![Verificación ShellForSell HTB](./verificacioncorrecta.png)
 
 
 ---
